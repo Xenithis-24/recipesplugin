@@ -1,0 +1,26 @@
+prefix: "<gray>[<gold>Recipes</gold>]</gray> "
+
+no-permission: "<red>You do not have permission to do that."
+reload-success: "<green>Configuration reloaded successfully."
+usage: "<yellow>Usage: /recipes [item|reload]"
+item-not-found: "<red>No recipe was found for '<item>'."
+player-only: "<red>Only players can use this command."
+search-prompt: "<yellow>Type the name of an item in chat to search, or type 'cancel' to abort."
+search-cancelled: "<yellow>Search cancelled."
+search-no-results: "<red>No recipes matched '<query>'."
+
+categories:
+  tools_weapons: "<white>Tools & Weapons"
+  armor: "<white>Armor"
+  blocks: "<white>Blocks"
+  redstone: "<white>Redstone"
+  food: "<white>Food"
+  custom: "<white>Custom Items"
+
+buttons:
+  back: "<yellow>« Back"
+  next-page: "<yellow>Next Page »"
+  previous-page: "<yellow>« Previous Page"
+  search: "<aqua>Search"
+  close: "<red>Close"
+  page-indicator: "<gray>Page <page>/<max>"

@@ -1,0 +1,46 @@
+# RecipesPlugin configuration
+
+settings:
+  # If false, recipes added by minecraft itself are hidden (only custom plugin recipes show).
+  # NOTE: this only works for recipes registered under a non-"minecraft:" namespace.
+  # If your custom recipes OVERRIDE vanilla recipe IDs (e.g. a datapack that changes
+  # the recipe for minecraft:stick), this setting cannot tell them apart from real
+  # vanilla recipes. Use whitelist-mode below instead for that case.
+  show-vanilla-recipes: true
+
+  # How many items are shown per page in the recipe list GUI (max 45).
+  items-per-page: 45
+
+  # Materials to hide everywhere from the recipe book (case-insensitive material names).
+  # Ignored while whitelist-mode is true.
+  blacklisted-items:
+    - BARRIER
+    - COMMAND_BLOCK
+
+  # If true, ONLY the materials listed in whitelisted-items will ever appear in the
+  # GUI, and they will all be placed in the "Custom Items" category. Use this when
+  # your custom recipes override vanilla recipe IDs (so they can't be auto-detected).
+  whitelist-mode: true
+  whitelisted-items:
+    - BREEZE_ROD
+    - TURTLE_SCUTE
+    - VILLAGER_SPAWN_EGG
+    - PLAYER_HEAD
+    - SHULKER_BOX
+    - PURPUR_BLOCK
+    - ANVIL
+    - WITHER_SKELETON_SKULL
+    - SUGAR_CANE
+    - NETHERITE_INGOT
+    - SHIELD
+    - GUNPOWDER
+    - COBWEB
+    - GOLDEN_APPLE
+
+gui:
+  # Material used to fill empty slots in every GUI.
+  filler-item: GRAY_STAINED_GLASS_PANE
+  titles:
+    category-menu: "<dark_gray>Recipe Book"
+    recipe-list: "<dark_gray>Recipes - <category>"
+    recipe-view: "<dark_gray>Recipe - <item>"
